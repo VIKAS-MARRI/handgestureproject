@@ -1,0 +1,23 @@
+# Hand Gesture Robot Control System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Computer Vision
+opencv-python==4.8.1.78
+mediapipe==0.10.32
+
+# Serial Communication
+pyserial==3.5
+
+# HTTP Communication (optional)
+requests==2.31.0
+
+# Flask for Web Interface (optional)
+flask==3.0.0
+flask-cors==4.0.0
+
+# Utilities
+numpy==1.24.3
+
+# Additional useful packages (optional)
+matplotlib==3.8.2  # For plotting data
+scikit-learn==1.3.2  # For custom ML models
